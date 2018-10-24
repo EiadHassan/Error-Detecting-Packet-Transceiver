@@ -1,0 +1,24 @@
+ 
+****************************************
+Report : cell
+Design : wrapper
+Version: G-2012.06-SP2
+Date   : Wed Oct 24 05:51:43 2018
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+rx_inst                   rx                              139.117997
+                                                                    h, n
+tx_inst                   TX                              132.201998
+                                                                    h, n
+--------------------------------------------------------------------------------
+Total 2 cells                                             271.319995
+1

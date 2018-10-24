@@ -1,0 +1,204 @@
+**************************************************
+Report         : passing_points
+
+Reference      : r:/WORK/wrapper
+Implementation : i:/WORK/wrapper
+Version        : G-2012.06-SP2
+Date           : Wed Oct 24 07:58:15 2018
+**************************************************
+
+56 Passing compare points:
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/current_state_reg
+  Impl DFF        i:/WORK/wrapper/rx_inst/current_state_reg
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_0_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_0_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_10_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_10_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_1_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_1_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_2_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_2_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_3_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_3_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_4_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_4_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_5_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_5_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_6_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_6_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_7_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_7_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_8_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_8_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_data_reg_9_
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_data_reg_9_
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_error_reg
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_error_reg
+
+  Ref  DFF        r:/WORK/wrapper/rx_inst/rx_valid_reg
+  Impl DFF        i:/WORK/wrapper/rx_inst/rx_valid_reg
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_0_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_0_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_10_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_10_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_1_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_1_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_2_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_2_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_3_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_3_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_4_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_4_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_5_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_5_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_6_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_6_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_7_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_7_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_8_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_8_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/TX_data_reg_reg_9_
+  Impl DFF        i:/WORK/wrapper/tx_inst/TX_data_reg_reg_9_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/cs_reg_0_
+  Impl DFF        i:/WORK/wrapper/tx_inst/cs_reg_0_
+
+  Ref  DFF        r:/WORK/wrapper/tx_inst/cs_reg_1_
+  Impl DFF        i:/WORK/wrapper/tx_inst/cs_reg_1_
+
+  Ref  Port       r:/WORK/wrapper/TX_busy
+  Impl Port       i:/WORK/wrapper/TX_busy
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[0]
+  Impl Port       i:/WORK/wrapper/TX_link_out[0]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[10]
+  Impl Port       i:/WORK/wrapper/TX_link_out[10]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[11]
+  Impl Port       i:/WORK/wrapper/TX_link_out[11]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[12]
+  Impl Port       i:/WORK/wrapper/TX_link_out[12]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[13]
+  Impl Port       i:/WORK/wrapper/TX_link_out[13]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[14]
+  Impl Port       i:/WORK/wrapper/TX_link_out[14]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[1]
+  Impl Port       i:/WORK/wrapper/TX_link_out[1]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[2]
+  Impl Port       i:/WORK/wrapper/TX_link_out[2]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[3]
+  Impl Port       i:/WORK/wrapper/TX_link_out[3]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[4]
+  Impl Port       i:/WORK/wrapper/TX_link_out[4]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[5]
+  Impl Port       i:/WORK/wrapper/TX_link_out[5]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[6]
+  Impl Port       i:/WORK/wrapper/TX_link_out[6]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[7]
+  Impl Port       i:/WORK/wrapper/TX_link_out[7]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[8]
+  Impl Port       i:/WORK/wrapper/TX_link_out[8]
+
+  Ref  Port       r:/WORK/wrapper/TX_link_out[9]
+  Impl Port       i:/WORK/wrapper/TX_link_out[9]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[0]
+  Impl Port       i:/WORK/wrapper/rx_data[0]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[10]
+  Impl Port       i:/WORK/wrapper/rx_data[10]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[1]
+  Impl Port       i:/WORK/wrapper/rx_data[1]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[2]
+  Impl Port       i:/WORK/wrapper/rx_data[2]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[3]
+  Impl Port       i:/WORK/wrapper/rx_data[3]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[4]
+  Impl Port       i:/WORK/wrapper/rx_data[4]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[5]
+  Impl Port       i:/WORK/wrapper/rx_data[5]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[6]
+  Impl Port       i:/WORK/wrapper/rx_data[6]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[7]
+  Impl Port       i:/WORK/wrapper/rx_data[7]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[8]
+  Impl Port       i:/WORK/wrapper/rx_data[8]
+
+  Ref  Port       r:/WORK/wrapper/rx_data[9]
+  Impl Port       i:/WORK/wrapper/rx_data[9]
+
+  Ref  Port       r:/WORK/wrapper/rx_error
+  Impl Port       i:/WORK/wrapper/rx_error
+
+  Ref  Port       r:/WORK/wrapper/rx_valid
+  Impl Port       i:/WORK/wrapper/rx_valid
+
+ [BBNet: multiply-driven net
+  BBPin: black-box pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1

@@ -1,0 +1,121 @@
+#@ # 
+#@ # Running fm_shell Version G-2012.06-SP2 for amd64 -- Aug 23, 2012
+#@ # Date:   Wed Oct 24 07:58:14 2018
+#@ # Run by: ahesham@localhost.localdomain
+#@ 
+
+source /usr/synopsys/Formality/admin/setup/.synopsys_fm.setup
+#@ # -- Starting source /usr/synopsys/Formality/admin/setup/.synopsys_fm.setup
+
+#@ #
+#@ # .synopsys_fm.setup: Initialization File for Formality
+#@ #
+#@ 
+#@ 
+#@ #
+#@ # Enable stack trace output on fatal.  Not available for all architectures.
+#@ #
+#@ if { $sh_arch == "sparc" || $sh_arch == "sparcOS5" ||      $sh_arch == "hp700" || $sh_arch == "hpux10" } {
+#@   set_unix_variable SYNOPSYS_TRACE ""
+#@ }
+#@ 
+#@ #
+#@ # Variable settings
+#@ #
+#@ set sh_new_variable_message true
+#@ 
+#@ #
+#@ # Synopsys strongly recommends that you uncomment the following command
+#@ # in order to set sh_command_abbrev_mode to the value "Command-Line-Only".
+#@ # Command abbreviation is intended as an interactive convenience.  Using
+#@ # abbreviations in scripts can cause commands to fail in subsequent releases.
+#@ # 
+#@ #set sh_command_abbrev_mode "Command-Line-Only"
+#@ 
+#@ #
+#@ # Some useful aliases
+#@ #
+#@ alias list_commands		help
+#@ 
+#@ #
+#@ # The alias of q to quit is commented out.  Remove the comment 
+#@ # character if you want this alias.  Some users find that having 
+#@ # this particular alias causes problems when mixed with page-mode
+#@ # for reports - an accidental repeated 'q' not only cancels the
+#@ # output but exits the tool.
+#@ #
+#@ #alias q quit
+#@ # -- End source /usr/synopsys/Formality/admin/setup/.synopsys_fm.setup
+
+source -echo -verbose ./scripts/fm_run.tcl
+#@ # -- Starting source ./scripts/fm_run.tcl
+
+#@ ##NOTE: make sure the network is connected before running formality
+#@ set design wrapper
+#@ set SSLIB "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db"
+#@ set_app_var search_path "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
+#@ read_db -technology_library [list NangateOpenCellLibrary_ss0p95vn40c.db]
+#@ set synopsys_auto_setup true
+#@ set_svf "./default.svf"
+#@ 
+#@ 
+#@ ##Reference Container
+#@ 
+#@ # Read reference Design Verilog Files
+#@ read_verilog -container r "./RTL/${design}.v ./RTL/TX.v ./RTL/RX.v"
+#@ #read_db -container r [list $SSLIB]
+#@ #set_reference_design r:/WORK/${design}
+#@ set_top r:/WORK/${design}
+#@ 
+#@ 
+#@ ##Implementation Container
+#@ 
+#@ # Read implementation Design Files
+#@ #read_ddc -container i "/home/ahesham/LABS/LAB3/output/sdet.ddc"
+#@ 
+#@ # Read implementation technology libraries
+#@ #read_db -container i [list $SSLIB]
+#@ 
+#@ # set the top implementation Design
+#@ #set_implementation_design i:/WORK/${design}
+#@ read_verilog -container i "./output/${design}.v"
+#@ set_top i:/WORK/${design}
+#@ 
+#@ 
+#@ 
+#@ #Don't verify
+#@ #scan in
+#@ #set_dont_verify_points -type port r:/WORK/*/SI
+#@ #set_dont_verify_points -type port i:/WORK/*/SI
+#@ 
+#@ #scan_out
+#@ #set_dont_verify_points -type port r:/WORK/*/SO
+#@ #set_dont_verify_points -type port i:/WORK/*/SO
+#@ 
+#@ 
+#@ 
+#@ 
+#@ #Match compare points (DFFs and output ports) and run formal proof
+#@ 
+#@ match
+#@ 
+#@ ######################### Run Verification ########################
+#@ 
+#@ set successful [verify]
+#@ if {!$successful} {
+#@ diagnose
+#@ analyze_points -failing
+#@ }
+#@ 
+#@ ########################### Reporting ############################# 
+#@ report_passing_points > "passing_points.rpt"
+#@ report_failing_points > "failing_points.rpt"
+#@ report_aborted_points > "aborted_points.rpt"
+#@ report_unverified_points > "unverified_points.rpt"
+#@ 
+#@ report_status > ./reports/formality_verification_result.rpt
+#@ ########################### Start GUI ############################# 
+#@ start_gui
+#@ 
+#@ # -- End source ./scripts/fm_run.tcl
+
