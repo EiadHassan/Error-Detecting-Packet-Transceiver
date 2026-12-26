@@ -56,12 +56,20 @@ analyze_points -failing
 }
 
 ########################### Reporting ############################# 
-report_passing_points > "passing_points.rpt"
-report_failing_points > "failing_points.rpt"
-report_aborted_points > "aborted_points.rpt"
-report_unverified_points > "unverified_points.rpt"
+file mkdir ./reports
+report_passing_points > ./reports/passing_points.rpt
+report_failing_points > ./reports/failing_points.rpt
+report_aborted_points > ./reports/aborted_points.rpt
+report_unverified_points > ./reports/unverified_points.rpt
 
 report_status > ./reports/formality_verification_result.rpt
 ########################### Start GUI ############################# 
 start_gui
+
+
+
+
+
+
+
 

@@ -5,8 +5,8 @@ vlib work
 vmap work work
 
 
-vlog -work work RX.sv
-vlog -work work RX_tb.sv
+vlog -work work RTL/RX.v
+vlog -sv -work work Testbenches/RX_tb.sv
 
 vsim -voptargs=+acc -onfinish stop work.rx_tb
 

@@ -1,8 +1,8 @@
 module TX_tb();
 
-    // Golden vectors written by hamming_golden.m (run it before simulating).
+    // Golden vectors written by golden/hamming_golden.m (run it before simulating).
     // Each line (hex): payload  expected_header_codeword  expected_payload_codeword
-    parameter  VEC_FILE = "tx_vectors.txt";
+    parameter  VEC_FILE = "golden/tx_vectors.txt";
     localparam MAX_VEC  = 256;
 
     reg clk,rst_n;
@@ -29,7 +29,7 @@ module TX_tb();
         num_vec = 0;
         fd = $fopen(VEC_FILE,"r");
         if(fd==0) begin
-            $display("ERROR: cannot open %s (run hamming_golden.m first, and simulate from the folder that holds it)",VEC_FILE);
+            $display("ERROR: cannot open %s (run golden/hamming_golden.m first, and simulate from the repo root)",VEC_FILE);
             $finish;
         end
         while(num_vec < MAX_VEC &&

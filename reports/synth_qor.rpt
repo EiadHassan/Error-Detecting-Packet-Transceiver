@@ -3,7 +3,7 @@
 Report : qor
 Design : wrapper
 Version: G-2012.06-SP2
-Date   : Wed Oct 24 05:51:43 2018
+Date   : Wed Dec 26 13:01:23 2018
 ****************************************
 
 
@@ -59,10 +59,10 @@ Date   : Wed Oct 24 05:51:43 2018
   Compile CPU Statistics
   -----------------------------------------
   Resource Sharing:                    0.02
-  Logic Optimization:                  0.08
-  Mapping Optimization:                0.12
+  Logic Optimization:                  0.07
+  Mapping Optimization:                0.10
   -----------------------------------------
-  Overall Compile Time:                0.85
+  Overall Compile Time:                0.78
   Overall Compile Wall Clock Time:     1.27
 
 1

@@ -1,14 +1,11 @@
 quit -sim
 if {[file exists work]} { vdel -lib work -all }
-file mkdir sim
-cd sim 
-
 vlib work
 vmap work work
 
-vlog -sv -work work RTL/TX.v
-vlog -sv -work work RTL/RX.v
-vlog -sv -work work RTL/wrapper.v
+vlog -work work RTL/TX.v
+vlog -work work RTL/RX.v
+vlog -work work RTL/wrapper.v
 vlog -sv -work work Testbenches/wrapper_tb.sv
 
 vsim -voptargs=+acc -onfinish stop work.wrapper_tb

@@ -6,7 +6,7 @@ Report : timing
         -max_paths 10
 Design : wrapper
 Version: G-2012.06-SP2
-Date   : Wed Oct 24 05:51:43 2018
+Date   : Wed Dec 26 13:01:33 2018
 ****************************************
 
 Operating Conditions: typical   Library: NangateOpenCellLibrary_tt1p1v25c

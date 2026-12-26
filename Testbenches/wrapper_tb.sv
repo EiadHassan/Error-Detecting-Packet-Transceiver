@@ -45,7 +45,7 @@ module wrapper_tb;
     endtask
 
     //----------------------------------------------------------------------
-    // Phase 1: Verify TX outputs against tx_vectors.txt
+    // Phase 1: Verify TX outputs against golden/tx_vectors.txt
     //----------------------------------------------------------------------
     task automatic run_tx_vectors(input string fname);
         integer fd, rc, idx;
@@ -98,7 +98,7 @@ module wrapper_tb;
     endtask
 
     //----------------------------------------------------------------------
-    // Phase 2: Verify RX outputs against rx_vectors.txt
+    // Phase 2: Verify RX outputs against golden/rx_vectors.txt
     // Lines 1..5 test WAIT_HDR; lines 6..10 test RX_DATA (preceded by HDR)
     //----------------------------------------------------------------------
     task automatic run_rx_vectors(input string fname);
@@ -167,7 +167,7 @@ module wrapper_tb;
                              $sformatf("Pre-payload HDR (%04h): rx_valid=%b rx_error=%b (exp 1/0)",
                                        HDR_CW, rx_valid, rx_error));
 
-                    // Drive payload vector from rx_vectors.txt
+                    // Drive payload vector from golden/rx_vectors.txt
                     rx_link_in = rx_word;
                     @(negedge clk);
                     exp_v = ~exp_err;
@@ -202,11 +202,11 @@ module wrapper_tb;
 
         rst_n = 1'b1;
 
-        $display("\n=== Phase 1: TX vs tx_vectors.txt ===");
-        run_tx_vectors("tx_vectors.txt");
+        $display("\n=== Phase 1: TX vs golden/tx_vectors.txt ===");
+        run_tx_vectors("golden/tx_vectors.txt");
 
-        $display("\n=== Phase 2: RX vs rx_vectors.txt ===");
-        run_rx_vectors("rx_vectors.txt");
+        $display("\n=== Phase 2: RX vs golden/rx_vectors.txt ===");
+        run_rx_vectors("golden/rx_vectors.txt");
 
         $display("\n=== Phase 3: RX Payload Equals Header (No False Trigger) ===");
         $display("[RX Case 11] Payload equals header (0x7EBE after 0x7EBE)");

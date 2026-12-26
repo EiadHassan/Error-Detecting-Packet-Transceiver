@@ -84,3 +84,4 @@ set_wire_load_model -name "5K_hvratio_1_1" \
 
 report_timing -delay_type min -max_paths 10 > ./reports/ff_hold.rpt
 report_power > ./reports/sta_ff_power.rpt
+

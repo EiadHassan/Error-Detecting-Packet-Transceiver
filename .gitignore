@@ -1,4 +1,26 @@
-work
+# ModelSim / QuestaSim
+work/
+sim/
+sim_gls/
 vsim.wlf
+wlf*
 modelsim.ini
 transcript
+plusacc
+
+# Synopsys Design Compiler / Formality / PrimeTime
+syn_work/
+FM_WORK/
+formality_svf/
+alib-52/
+*.svf
+*.lck
+*.log
+clog*
+logs/
+
+# Editor backups & OS/filesystem temp files
+*~
+*.swp
+.fuse_hidden*
+.DS_Store
