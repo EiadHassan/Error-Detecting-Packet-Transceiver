@@ -4,40 +4,42 @@ set FFDB "NangateOpenCellLibrary_ff1p25v0c.db"
 set TTDB "NangateOpenCellLibrary_tt1p1v25c.db"
 set_app_var search_path "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
 
+sh rm -rf work reports output
+sh mkdir -p work output reports/synth reports/ss reports/tt reports/ff
+define_design_lib work -path ./work
+
 # synthesize with SS cells only; FF is loaded for min delays
 set_app_var target_library [list $SSDB]
 set_app_var link_library   [list * $SSDB $FFDB]
 set_min_library $SSDB -min_version $FFDB
-
-sh rm -rf work reports output
-sh mkdir -p work output reports
-define_design_lib work -path ./work
 
 analyze -library work -format verilog [list ./RTL/TX.v ./RTL/RX.v ./RTL/${design}.v]
 elaborate $design -lib work
 current_design $design
 link
 check_design
-
 source ./scripts/constraint.sdc
-set_operating_conditions -analysis_type bc_wc \
-    -max "worst_low" -max_library "NangateOpenCellLibrary_ss0p95vn40c" 
+
 # SS wire loads for setup, FF wire loads for hold
 set_wire_load_model -name "5K_hvratio_1_1" -max \
     -library "NangateOpenCellLibrary_ss0p95vn40c"
 
+set_operating_conditions -analysis_type bc_wc \
+    -max "worst_low" -max_library "NangateOpenCellLibrary_ss0p95vn40c" 
+
 set_max_area 0
-report_clock > ./reports/clock.rpt
+
+report_clock > ./reports/synth/clock.rpt
 check_timing
 
 compile -map_effort medium
 
-report_area      > ./reports/synth_area.rpt
-report_cell      > ./reports/synth_cells.rpt
-report_qor       > ./reports/synth_qor.rpt
-report_resources > ./reports/synth_resources.rpt
-report_timing -delay_type max -max_paths 10 > ./reports/ss_setup.rpt
-report_power     > ./reports/sta_ss_power.rpt
+report_area      > ./reports/synth/area.rpt
+report_cell      > ./reports/synth/cells.rpt
+report_qor       > ./reports/synth/qor.rpt
+report_resources > ./reports/synth/resources.rpt
+report_timing -delay_type max -max_paths 10 > ./reports/ss/setup_ss.rpt
+report_power     > ./reports/ss/power_ss.rpt
 
 define_name_rules no_case -case_insensitive
 change_names -rule no_case -hierarchy
@@ -49,6 +51,7 @@ write_sdc output/${design}.sdc
 write -hierarchy -format verilog -output output/${design}.v
 write -f ddc -hierarchy -output output/${design}.ddc
 write_sdf output/${design}.sdf
+set_svf ./output/${design}.svf
 
 # TT pass: reload the netlist and link it to TT
 remove_design -all
@@ -63,9 +66,9 @@ set_operating_conditions -analysis_type single \
 set_wire_load_model -name "5K_hvratio_1_1" \
     -library "NangateOpenCellLibrary_tt1p1v25c"
 
-report_timing -delay_type max -max_paths 10 > ./reports/sta_tt_setup.rpt
-report_timing -delay_type min -max_paths 10 > ./reports/sta_tt_hold.rpt
-report_power > ./reports/sta_tt_power.rpt
+report_timing -delay_type max -max_paths 10 > ./reports/tt/setup_tt.rpt
+report_timing -delay_type min -max_paths 10 > ./reports/tt/hold_tt.rpt
+report_power > ./reports/tt/power_tt.rpt
 
 # FF pass: reload the same netlist and link it to FF
 remove_design -all
@@ -82,6 +85,6 @@ set_operating_conditions -analysis_type single \
 set_wire_load_model -name "5K_hvratio_1_1" \
     -library "NangateOpenCellLibrary_ff1p25v0c"
 
-report_timing -delay_type min -max_paths 10 > ./reports/ff_hold.rpt
-report_power > ./reports/sta_ff_power.rpt
+report_timing -delay_type min -max_paths 10 > ./reports/ff/hold_ff.rpt
+report_power > ./reports/ff/power_ff.rpt
 

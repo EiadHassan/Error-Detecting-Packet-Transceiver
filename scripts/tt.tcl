@@ -9,6 +9,7 @@ set_operating_conditions -analysis_type single \
 set_wire_load_model -name "5K_hvratio_1_1" \
     -library "NangateOpenCellLibrary_tt1p1v25c"
 
-report_timing -delay_type max -max_paths 10 > ./reports/sta_tt_setup.rpt
-report_timing -delay_type min -max_paths 10 > ./reports/sta_tt_hold.rpt
-report_power > ./reports/sta_tt_power.rpt
+sh mkdir -p ./reports/tt
+report_timing -delay_type max -max_paths 10 > ./reports/tt/setup.rpt
+report_timing -delay_type min -max_paths 10 > ./reports/tt/hold.rpt
+report_power > ./reports/tt/power.rpt

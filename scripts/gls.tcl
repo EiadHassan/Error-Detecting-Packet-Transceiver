@@ -8,6 +8,9 @@ vlog /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/F
 vlog ./output/${design}.v
 vlog -sv ./Testbenches/wrapper_tb.sv
 
-vsim -voptargs="+acc" -sdfmax /wrapper_tb/dut=./output/${design}.sdf work.wrapper_tb -do "add wave -r /*; run -all"
+vsim -voptargs="+acc" -sdfmax /wrapper_tb/dut=./output/${design}.sdf work.wrapper_tb 
 #-sdftyp
 #-sdfmin
+#-sdfmax
+add wave -r /*
+run -all

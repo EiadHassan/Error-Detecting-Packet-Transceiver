@@ -11,6 +11,8 @@ plusacc
 # Synopsys Design Compiler / Formality / PrimeTime
 syn_work/
 FM_WORK/
+reports/
+output/
 formality_svf/
 alib-52/
 *.svf

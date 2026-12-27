@@ -4,7 +4,7 @@ set SSLIB "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12
 set_app_var search_path "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
 read_db -technology_library [list NangateOpenCellLibrary_ss0p95vn40c.db]
 set synopsys_auto_setup true
-set_svf "./default.svf"
+set_svf "./output/${design}.svf"
 
 
 ##Reference Container
