@@ -8,13 +8,22 @@ modelsim.ini
 transcript
 plusacc
 
-# Synopsys Design Compiler / Formality / PrimeTime
+# Synopsys Design Compiler / Formality / IC Compiler / PrimeTime
 syn_work/
+pnr_work/
+pna_output/
+cpd_*/
+.dbg/
+.tmp.itf2TLU.*
+net.acts
 FM_WORK/
 reports/
 output/
 formality_svf/
 alib-52/
+icc_gui.output
+icc_output.txt
+*_port_map.*
 *.svf
 *.lck
 *.log

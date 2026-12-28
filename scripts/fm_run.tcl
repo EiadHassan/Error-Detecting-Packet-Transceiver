@@ -1,10 +1,14 @@
 ##NOTE: make sure the network is connected before running formality
-set design wrapper
+if {[info exists ::env(DESIGN)] && [string length $::env(DESIGN)] > 0} {
+    set design $::env(DESIGN)
+} else {
+    set design wrapper
+}
 set SSLIB "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db"
 set_app_var search_path "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
 read_db -technology_library [list NangateOpenCellLibrary_ss0p95vn40c.db]
 set synopsys_auto_setup true
-set_svf "./output/${design}.svf"
+set_svf "./output/syn/${design}.svf"
 
 
 ##Reference Container
@@ -26,7 +30,7 @@ set_top r:/WORK/${design}
 
 # set the top implementation Design
 #set_implementation_design i:/WORK/${design}
-read_verilog -container i "./output/${design}.v"
+read_verilog -container i "./output/syn/${design}.v"
 set_top i:/WORK/${design}
 
 
@@ -56,13 +60,13 @@ analyze_points -failing
 }
 
 ########################### Reporting ############################# 
-file mkdir ./reports
-report_passing_points > ./reports/passing_points.rpt
-report_failing_points > ./reports/failing_points.rpt
-report_aborted_points > ./reports/aborted_points.rpt
-report_unverified_points > ./reports/unverified_points.rpt
+file mkdir ./reports/fm
+report_passing_points > ./reports/fm/passing_points.rpt
+report_failing_points > ./reports/fm/failing_points.rpt
+report_aborted_points > ./reports/fm/aborted_points.rpt
+report_unverified_points > ./reports/fm/unverified_points.rpt
 
-report_status > ./reports/formality_verification_result.rpt
+report_status > ./reports/fm/formality_verification_result.rpt
 ########################### Start GUI ############################# 
 start_gui
 
