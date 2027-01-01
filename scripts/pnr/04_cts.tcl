@@ -1,6 +1,6 @@
 ############### Stage 4: Clock Tree Synthesis (CTS) ####################
 source ./scripts/pnr/00_common.tcl
-open_stage_cel $mw_lib ${design}_4_placed
+open_stage_cel $mw_lib ${design}_4
 
 set cts_rpt_dir "${report_dir}/cts"
 file mkdir $cts_rpt_dir

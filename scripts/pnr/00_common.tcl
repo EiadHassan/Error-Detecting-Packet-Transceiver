@@ -17,7 +17,7 @@ set tlupmax     "$sc_dir/tech/rcxt/FreePDK45_10m_Cmax.tlup"
 set tlupmin     "$sc_dir/tech/rcxt/FreePDK45_10m_Cmin.tlup"
 set tech2itf    "$sc_dir/tech/rcxt/FreePDK45_10m.map"
 
-set SSDB "NangateOpenCellLibrary_ss0p95vn40c.db"
+set SSDB "NangateOpenCellLibrary_ss0p95v125c.db"
 set FFDB "NangateOpenCellLibrary_ff1p25v0c.db"
 
 set_app_var search_path    "$sc_dir/lib/Front_End/Liberty/NLDM"
@@ -36,7 +36,7 @@ proc load_tlu_plus {} {
 # Enable BC-WC dual-corner analysis (SS for setup, FF for hold)
 proc set_bc_wc_op_cond {} {
     set_operating_conditions -analysis_type bc_wc \
-        -max "worst_low" -max_library "NangateOpenCellLibrary_ss0p95vn40c" \
+        -max "worst_low" -max_library "NangateOpenCellLibrary_ss0p95v125c" \
         -min "fast"      -min_library "NangateOpenCellLibrary_ff1p25v0c"
 }
 

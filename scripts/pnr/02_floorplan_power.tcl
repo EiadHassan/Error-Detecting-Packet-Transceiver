@@ -7,7 +7,7 @@ set supply_voltage 1.1
 
 ############### FloorPlan ####################
 # Core ~ 20.14 x 19.60 um; 3.6 um io2core -> compact ~ 27.34 x 26.80 um die
-create_floorplan -core_utilization 0.66 \
+create_floorplan -core_utilization 0.60 \
     -start_first_row -flip_first_row \
     -left_io2core 3.6 -bottom_io2core 3.6 -right_io2core 3.6 -top_io2core 3.6
 save_mw_cel -as ${design}_2_fp

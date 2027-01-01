@@ -1,4 +1,6 @@
 ############### Stage 6: Finishing & Signoff Export ####################
+set power_budget   0.2
+set supply_voltage 1.1
 source ./scripts/pnr/00_common.tcl
 open_stage_cel $mw_lib ${design}_6_routed
 
@@ -36,5 +38,6 @@ write_verilog -pg -no_physical_only_cells ${output_dir}/${design}_icc.v
 write_verilog -no_physical_only_cells     ${output_dir}/${design}_icc_nopg.v
 extract_rc
 write_parasitics -output ${output_dir}/${design}.spef
+analyze_fp_rail -nets {VDD VSS} -power_budget $power_budget -voltage_supply $supply_voltage
 
 finish_stage 1
