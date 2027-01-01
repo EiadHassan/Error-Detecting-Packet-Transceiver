@@ -1,0 +1,69 @@
+ 
+****************************************
+Report : clock tree
+Design : wrapper
+Version: G-2012.06-ICC-SP2
+Date   : Tue Jan  1 06:55:44 2019
+****************************************
+
+Global Settings for clock trees
+-------------------------------
+Top Mode: False
+Logic Level Balance: False
+OCV Aware Clustering: False
+OCV Path Sharing: False
+Target skew: 0.000000
+Target early delay: 0.000000
+Max buffer levels: 200.000000
+Max transition: 0.500000
+Max capacitance: 600.000000
+Max fanout: 2000
+Buffer relocation: Yes
+Buffer sizing: Yes
+Gate relocation: Yes
+Gate sizing: No
+Config file read: None
+Config file write: None
+Use default routing rule for sinks: Yes, for bottom level
+ ---------- All nets use DEFAULT routing rule ----------
+ -------------------------------------------------------
+
+Clock Tree Settings for clock clk at root pin clk
+Target skew: 0.500000
+Target early delay: 0.100000
+Max buffer levels: 200
+Max transition: 0.300000
+Max capacitance: 300.000000
+Max fanout: 10
+Buffer relocation: Yes
+Buffer sizing: Yes
+Gate relocation: Yes
+Gate sizing: Yes
+
+Nets with nondefault routing rules for clock clk at root pin clk:
+clk :   my_route_rule
+ ---------- All other nets use DEFAULT routing rule -----------
+
+Layers Available for Clock Routing {
+    "metal3"
+    "metal4"
+    "metal5"
+     and all layers in between min and max layers if applicable.
+}
+Buffers Available for Clock Tree Synthesis {
+    "NangateOpenCellLibrary_ss0p95v125c/CLKBUF_X1"  ( maxTrans: 0.500     , maxLoad: 60.696    , maxFanout: N/A )
+    "NangateOpenCellLibrary_ff1p25v0c/CLKBUF_X1"  ( maxTrans: 0.146     , maxLoad: 60.730    , maxFanout: N/A )
+    "NangateOpenCellLibrary_ss0p95v125c/CLKBUF_X2"  ( maxTrans: 0.500     , maxLoad: 121.307   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ff1p25v0c/CLKBUF_X2"  ( maxTrans: 0.146     , maxLoad: 121.460   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ss0p95v125c/CLKBUF_X3"  ( maxTrans: 0.500     , maxLoad: 181.867   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ff1p25v0c/CLKBUF_X3"  ( maxTrans: 0.146     , maxLoad: 181.885   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ss0p95v125c/CLKBUF_X1"  ( maxTrans: 0.500     , maxLoad: 60.696    , maxFanout: N/A )
+    "NangateOpenCellLibrary_ff1p25v0c/CLKBUF_X1"  ( maxTrans: 0.146     , maxLoad: 60.730    , maxFanout: N/A )
+    "NangateOpenCellLibrary_ss0p95v125c/CLKBUF_X2"  ( maxTrans: 0.500     , maxLoad: 121.307   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ff1p25v0c/CLKBUF_X2"  ( maxTrans: 0.146     , maxLoad: 121.460   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ss0p95v125c/CLKBUF_X3"  ( maxTrans: 0.500     , maxLoad: 181.867   , maxFanout: N/A )
+    "NangateOpenCellLibrary_ff1p25v0c/CLKBUF_X3"  ( maxTrans: 0.146     , maxLoad: 181.885   , maxFanout: N/A )
+}
+Inverters Available for Clock Tree Synthesis {
+}
+1

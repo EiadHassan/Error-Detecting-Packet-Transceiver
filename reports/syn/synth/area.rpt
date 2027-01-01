@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : wrapper
+Version: G-2012.06-SP2
+Date   : Tue Jan  1 06:23:28 2019
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    NangateOpenCellLibrary_ss0p95v125c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db)
+
+Number of ports:                           58
+Number of nets:                            58
+Number of cells:                            2
+Number of combinational cells:              0
+Number of sequential cells:                 0
+Number of macros:                           0
+Number of buf/inv:                          0
+Number of references:                       2
+
+Combinational area:        183.274000
+Buf/Inv area:               23.142000
+Noncombinational area:     122.625996
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:           305.899996
+Total area:                 undefined
+1

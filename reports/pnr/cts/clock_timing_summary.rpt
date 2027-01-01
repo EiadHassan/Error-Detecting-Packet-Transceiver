@@ -1,0 +1,39 @@
+ 
+****************************************
+Report : clock timing
+        -type summary
+Design : wrapper
+Version: G-2012.06-ICC-SP2
+Date   : Tue Jan  1 06:55:45 2019
+****************************************
+
+  Clock: clk
+----------------------------------------------------------------------------
+  Maximum setup launch latency:
+      tx_inst/TX_data_reg_reg_7_/CK                          0.09      wrp-+
+
+  Minimum setup capture latency:
+      rx_inst/rx_data_reg_9_/CK                              0.09      wrp-+
+
+  Minimum hold launch latency:
+      rx_inst/rx_data_reg_9_/CK                              0.02      brp-+
+
+  Maximum hold capture latency:
+      tx_inst/TX_data_reg_reg_7_/CK                          0.02      brp-+
+
+  Maximum active transition:
+      rx_inst/current_state_reg/CK                           0.04      wrp-+
+
+  Minimum active transition:
+      rx_inst/rx_data_reg_7_/CK                              0.01      brp-+
+
+  Maximum setup skew:
+      rx_inst/current_state_reg/CK                                     wrp-+
+      rx_inst/rx_data_reg_9_/CK                              0.01      wrp-+
+
+  Maximum hold skew:
+      tx_inst/cs_reg_1_/CK                                             brp-+
+      tx_inst/TX_data_reg_reg_7_/CK                          0.00      brp-+
+----------------------------------------------------------------------------
+
+1

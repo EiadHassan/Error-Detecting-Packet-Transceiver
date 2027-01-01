@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+        -max_delay
+        -min_delay
+Design : wrapper
+Version: G-2012.06-ICC-SP2
+Date   : Tue Jan  1 06:55:45 2019
+****************************************
+
+	Parasitic source    : LPE
+	Parasitic mode      : RealRVirtualC
+	Extraction mode     : MIN_MAX
+	Extraction derating : 0/25/125
+
+   max_delay/setup ('clk' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   tx_inst/TX_data_reg_reg_5_/D
+                                1.47           1.48 r         0.00  (VIOLATED: increase significant digits)
+   tx_inst/TX_data_reg_reg_0_/D
+                                1.47           1.47 r         0.00  (VIOLATED: increase significant digits)
+
+
+   min_delay/hold ('clk' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   rx_inst/rx_data_reg_1_/D     0.08           0.07 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_5_/D     0.08           0.07 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_10_/D
+                                0.08           0.08 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_7_/D     0.07           0.07 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_8_/D     0.07           0.07 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_0_/D     0.08           0.08 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_4_/D     0.08           0.08 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_9_/D     0.07           0.07 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_2_/D     0.08           0.08 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_6_/D     0.08           0.08 f         0.00  (VIOLATED: increase significant digits)
+   rx_inst/rx_data_reg_3_/D     0.08           0.08 f         0.00  (VIOLATED: increase significant digits)
+
+
+1

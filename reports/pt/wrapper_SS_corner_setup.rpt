@@ -1,0 +1,394 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 10.00
+	-max_paths 10
+Design : wrapper
+Version: G-2012.06-SP2
+Date   : Tue Jan  1 06:31:10 2019
+****************************************
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_8_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U86/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_8_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.07       1.67
+  clock uncertainty                       -0.15       1.52
+  rx_inst/rx_data_reg_8_/CK (DFF_X1)                  1.52 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_9_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U88/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_9_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.07       1.67
+  clock uncertainty                       -0.15       1.52
+  rx_inst/rx_data_reg_9_/CK (DFF_X1)                  1.52 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_1_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U75/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_1_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_1_/CK (DFF_X1)                  1.53 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_7_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U84/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_7_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.07       1.67
+  clock uncertainty                       -0.15       1.52
+  rx_inst/rx_data_reg_7_/CK (DFF_X1)                  1.52 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_6_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U82/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_6_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_6_/CK (DFF_X1)                  1.53 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.07
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_3_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U78/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_3_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_3_/CK (DFF_X1)                  1.53 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.07
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_5_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U81/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_5_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_5_/CK (DFF_X1)                  1.53 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.07
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_2_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U76/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_2_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_2_/CK (DFF_X1)                  1.53 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.07
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_4_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U80/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_4_/D (DFF_X1)        0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_4_/CK (DFF_X1)                  1.53 r
+  library setup time                      -0.16       1.36
+  data required time                                  1.36
+  ---------------------------------------------------------------
+  data required time                                  1.36
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.07
+
+
+  Startpoint: rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_10_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (propagated)         0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[5] (in)                       0.00 &     0.00 f
+  rx_inst/rx_link_in[5] (rx)               0.00 &     0.00 f
+  rx_inst/U1/Z (XOR2_X1)                   0.19 &     0.19 f
+  rx_inst/U44/ZN (NAND2_X1)                0.07 &     0.26 r
+  rx_inst/U28/ZN (NAND2_X1)                0.05 &     0.31 f
+  rx_inst/U18/ZN (XNOR2_X1)                0.12 &     0.43 f
+  rx_inst/U22/ZN (XNOR2_X1)                0.16 &     0.59 r
+  rx_inst/U48/ZN (NAND4_X1)                0.10 &     0.69 f
+  rx_inst/U13/ZN (OAI21_X1)                0.48 &     1.17 r
+  rx_inst/U89/ZN (OAI22_X1)                0.13 &     1.30 f
+  rx_inst/rx_data_reg_10_/D (DFF_X1)       0.00 &     1.30 f
+  data arrival time                                   1.30
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (propagated)         0.08       1.68
+  clock uncertainty                       -0.15       1.53
+  rx_inst/rx_data_reg_10_/CK (DFF_X1)                 1.53 r
+  library setup time                      -0.16       1.37
+  data required time                                  1.37
+  ---------------------------------------------------------------
+  data required time                                  1.37
+  data arrival time                                  -1.30
+  ---------------------------------------------------------------
+  slack (MET)                                         0.07
+
+Warning: report_timing has satisfied the max_paths criteria. There are 46 further endpoints which have paths of interest with slack less than 10 that were not considered when generating this report. (UITE-502)
+
+1

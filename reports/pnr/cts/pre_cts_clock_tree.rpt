@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : clock tree
+Design : wrapper
+Version: G-2012.06-ICC-SP2
+Date   : Tue Jan  1 06:55:44 2019
+****************************************
+
+
+============ Global Skew Report ================
+
+Clock Tree Name                : "clk"
+Clock Period                   : 1.60000        
+Clock Tree root pin            : "clk"
+Number of Levels               : 1
+Number of Sinks                : 27
+Number of CT Buffers           : 0
+Number of CTS added gates      : 0
+Number of Preexisting Gates    : 0
+Number of Preexisting Buf/Inv  : 0
+Total Number of Clock Cells    : 0
+Total Area of CT Buffers       : 0.00000        
+Total Area of CT cells         : 0.00000        
+Max Global Skew                : 0.00072   
+Number of MaxTran Violators    : 0
+Number of MaxCap Violators     : 0
+Number of MaxFanout Violators  : 0
+
+
+Operating Condition               worst
+Clock global Skew                 0.001
+Longest path delay                0.001
+Shortest path delay               0.000
+
+The longest path delay end pin: tx_inst/TX_data_reg_reg_0_/CK
+The shortest path delay end pin: rx_inst/rx_data_reg_10_/CK
+
+The longest Path:
+Pin           Cap                 Fanout    Trans     Incr      Arri
+--------------------------------------------------------------------------------
+clk           0.000                      1  0.000     0.000     0.000     r
+clk           31.724                    27  0.000     0.000     0.000     r
+tx_inst/TX_data_reg_reg_0_/CK
+              31.724                     0  0.001     0.001     0.001     r
+[clock delay]                                                   0.001
+--------------------------------------------------------------------------------
+
+The Shortest Path:
+Pin           Cap                 Fanout    Trans     Incr      Arri
+--------------------------------------------------------------------------------
+clk           0.000                      1  0.000     0.000     0.000     r
+clk           31.724                    27  0.000     0.000     0.000     r
+rx_inst/rx_data_reg_10_/CK
+              31.724                     0  0.000     0.000     0.000     r
+[clock delay]                                                   0.000
+--------------------------------------------------------------------------------
+
+1

@@ -1,0 +1,25 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/wrapper
+Implementation : i:/WORK/wrapper
+Version        : G-2012.06-SP2
+Date           : Tue Jan  1 06:11:43 2019
+**************************************************
+
+Reference Design:      r:/WORK/wrapper
+Implementation Design: i:/WORK/wrapper
+Verification
+   Status:             SUCCEEDED
+   Passing Points:     56
+   Failing Points:     0
+   Aborted Points:     0
+   Unverified Points:  0
+Diagnosis
+   Status:             Not Run
+   Error Candidates:   0
+User Defined Setup
+   Equivalences:       0
+   Compare Points:     0
+   Constants:          0
+1

@@ -1,0 +1,462 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : wrapper
+Version: G-2012.06-SP2
+Date   : Tue Jan  1 06:23:30 2019
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary_tt1p1v25c
+Wire Load Model Mode: top
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U74/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_0_/D (DFF_X1)        0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_0_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_1_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U75/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_1_/D (DFF_X1)        0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_1_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_4_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U80/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_4_/D (DFF_X1)        0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_4_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_6_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U82/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_6_/D (DFF_X1)        0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_6_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_8_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U86/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_8_/D (DFF_X1)        0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_8_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_9_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U88/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_9_/D (DFF_X1)        0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_9_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[7]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_10_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  rx_link_in[7] (in)                       0.00       0.00 f
+  rx_inst/rx_link_in[7] (rx)               0.00       0.00 f
+  rx_inst/U46/ZN (XNOR2_X2)                0.08       0.08 f
+  rx_inst/U62/ZN (XNOR2_X1)                0.06       0.13 f
+  rx_inst/U61/ZN (XNOR2_X1)                0.06       0.19 f
+  rx_inst/U40/ZN (INV_X1)                  0.03       0.22 r
+  rx_inst/U39/ZN (NAND2_X1)                0.03       0.25 f
+  rx_inst/U4/ZN (NAND2_X2)                 0.04       0.29 r
+  rx_inst/U32/ZN (NAND4_X1)                0.06       0.35 f
+  rx_inst/U14/ZN (OAI21_X2)                0.06       0.41 r
+  rx_inst/U12/ZN (NAND2_X2)                0.05       0.46 f
+  rx_inst/U89/ZN (OAI22_X1)                0.05       0.52 r
+  rx_inst/rx_data_reg_10_/D (DFF_X1)       0.01       0.53 r
+  data arrival time                                   0.53
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_10_/CK (DFF_X1)      0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.53
+  -----------------------------------------------------------
+  slack (MET)                                         0.69
+
+
+  Startpoint: rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_2_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  rx_link_in[5] (in)                       0.00       0.00 r
+  rx_inst/rx_link_in[5] (rx)               0.00       0.00 r
+  rx_inst/U11/ZN (XNOR2_X1)                0.06       0.06 r
+  rx_inst/U45/ZN (INV_X1)                  0.02       0.08 f
+  rx_inst/U44/ZN (NAND2_X1)                0.03       0.11 r
+  rx_inst/U29/ZN (NAND2_X1)                0.03       0.15 f
+  rx_inst/U3/ZN (XNOR2_X2)                 0.06       0.21 f
+  rx_inst/U35/ZN (INV_X1)                  0.03       0.24 r
+  rx_inst/U34/ZN (NAND2_X1)                0.03       0.27 f
+  rx_inst/U17/ZN (NAND2_X1)                0.03       0.30 r
+  rx_inst/U48/ZN (NAND4_X1)                0.05       0.35 f
+  rx_inst/U13/ZN (OAI21_X2)                0.05       0.40 r
+  rx_inst/U5/Z (BUF_X4)                    0.06       0.46 r
+  rx_inst/U76/ZN (OAI22_X1)                0.04       0.50 f
+  rx_inst/rx_data_reg_2_/D (DFF_X1)        0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_2_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                         0.70
+
+
+  Startpoint: rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_3_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  rx_link_in[5] (in)                       0.00       0.00 r
+  rx_inst/rx_link_in[5] (rx)               0.00       0.00 r
+  rx_inst/U11/ZN (XNOR2_X1)                0.06       0.06 r
+  rx_inst/U45/ZN (INV_X1)                  0.02       0.08 f
+  rx_inst/U44/ZN (NAND2_X1)                0.03       0.11 r
+  rx_inst/U29/ZN (NAND2_X1)                0.03       0.15 f
+  rx_inst/U3/ZN (XNOR2_X2)                 0.06       0.21 f
+  rx_inst/U35/ZN (INV_X1)                  0.03       0.24 r
+  rx_inst/U34/ZN (NAND2_X1)                0.03       0.27 f
+  rx_inst/U17/ZN (NAND2_X1)                0.03       0.30 r
+  rx_inst/U48/ZN (NAND4_X1)                0.05       0.35 f
+  rx_inst/U13/ZN (OAI21_X2)                0.05       0.40 r
+  rx_inst/U5/Z (BUF_X4)                    0.06       0.46 r
+  rx_inst/U78/ZN (OAI22_X1)                0.04       0.50 f
+  rx_inst/rx_data_reg_3_/D (DFF_X1)        0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_3_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                         0.70
+
+
+  Startpoint: rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: rx_inst/rx_data_reg_5_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wrapper            5K_hvratio_1_1        NangateOpenCellLibrary_tt1p1v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  rx_link_in[5] (in)                       0.00       0.00 r
+  rx_inst/rx_link_in[5] (rx)               0.00       0.00 r
+  rx_inst/U11/ZN (XNOR2_X1)                0.06       0.06 r
+  rx_inst/U45/ZN (INV_X1)                  0.02       0.08 f
+  rx_inst/U44/ZN (NAND2_X1)                0.03       0.11 r
+  rx_inst/U29/ZN (NAND2_X1)                0.03       0.15 f
+  rx_inst/U3/ZN (XNOR2_X2)                 0.06       0.21 f
+  rx_inst/U35/ZN (INV_X1)                  0.03       0.24 r
+  rx_inst/U34/ZN (NAND2_X1)                0.03       0.27 f
+  rx_inst/U17/ZN (NAND2_X1)                0.03       0.30 r
+  rx_inst/U48/ZN (NAND4_X1)                0.05       0.35 f
+  rx_inst/U13/ZN (OAI21_X2)                0.05       0.40 r
+  rx_inst/U5/Z (BUF_X4)                    0.06       0.46 r
+  rx_inst/U81/ZN (OAI22_X1)                0.04       0.50 f
+  rx_inst/rx_data_reg_5_/D (DFF_X1)        0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock clk (rise edge)                    1.60       1.60
+  clock network delay (ideal)              0.00       1.60
+  clock uncertainty                       -0.35       1.25
+  rx_inst/rx_data_reg_5_/CK (DFF_X1)       0.00       1.25 r
+  library setup time                      -0.04       1.21
+  data required time                                  1.21
+  -----------------------------------------------------------
+  data required time                                  1.21
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                         0.70
+
+
+1

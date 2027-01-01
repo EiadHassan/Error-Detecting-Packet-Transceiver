@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : qor
+Design : wrapper
+Version: G-2012.06-SP2
+Date   : Tue Jan  1 06:23:28 2019
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              10.00
+  Critical Path Length:          1.20
+  Critical Path Slack:          -0.06
+  Critical Path Clk Period:      1.60
+  Total Negative Slack:         -0.87
+  No. of Violating Paths:       24.00
+  Worst Hold Violation:         -0.28
+  Total Hold Violation:         -6.90
+  No. of Hold Violations:       27.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          2
+  Hierarchical Port Count:         60
+  Leaf Cell Count:                185
+  Buf/Inv Cell Count:              39
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:       158
+  Sequential Cell Count:           27
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      183.274000
+  Noncombinational Area:   122.625996
+  Buf/Inv Area:             23.142000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:               305.899996
+  Design Area:             305.899996
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           238
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.09
+  Logic Optimization:                  0.85
+  Mapping Optimization:                4.07
+  -----------------------------------------
+  Overall Compile Time:                7.53
+  Overall Compile Wall Clock Time:     8.09
+
+1
