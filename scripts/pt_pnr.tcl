@@ -16,7 +16,7 @@ sh mkdir -p $report_dir
 
 # Flat list: every 4 elements are {Corner_Tag  DB_Filename  Operating_Condition  SPEF_File}
 set corners [list \
-    SS_corner  NangateOpenCellLibrary_ss0p95vn40c.db  worst_low  ./output/pnr/${design}.spef.max \
+    SS_corner  NangateOpenCellLibrary_ss0p95v125c.db  worst_low  ./output/pnr/${design}.spef.max \
     FF_corner  NangateOpenCellLibrary_ff1p25v0c.db   fast       ./output/pnr/${design}.spef.min \
 ]
 

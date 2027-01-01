@@ -4,9 +4,9 @@ if {[info exists ::env(DESIGN)] && [string length $::env(DESIGN)] > 0} {
 } else {
     set design wrapper
 }
-set SSLIB "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db"
+set SSLIB "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db"
 set_app_var search_path "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
-read_db -technology_library [list NangateOpenCellLibrary_ss0p95vn40c.db]
+read_db -technology_library [list NangateOpenCellLibrary_ss0p95v125c.db]
 set synopsys_auto_setup true
 set_svf "./output/syn/${design}.svf"
 

@@ -1,6 +1,6 @@
 set design $::env(DESIGN)
 
-set SSDB "NangateOpenCellLibrary_ss0p95vn40c.db"
+set SSDB "NangateOpenCellLibrary_ss0p95v125c.db"
 set FFDB "NangateOpenCellLibrary_ff1p25v0c.db"
 set TTDB "NangateOpenCellLibrary_tt1p1v25c.db"
 set_app_var search_path "/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
@@ -23,10 +23,10 @@ source ./scripts/constraint.sdc
 
 # SS wire loads for setup, FF wire loads for hold
 set_wire_load_model -name "5K_hvratio_1_1" -max \
-    -library "NangateOpenCellLibrary_ss0p95vn40c"
+    -library "NangateOpenCellLibrary_ss0p95v125c"
 
 set_operating_conditions -analysis_type bc_wc \
-    -max "worst_low" -max_library "NangateOpenCellLibrary_ss0p95vn40c" 
+    -max "worst_low" -max_library "NangateOpenCellLibrary_ss0p95v125c" 
 
 set_max_area 0
 
