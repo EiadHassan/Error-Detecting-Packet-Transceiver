@@ -4,13 +4,14 @@ GUI ?= 1
 SYN     ?= ./scripts/syn.tcl
 FM      ?= ./scripts/fm_run.tcl
 GLS     ?= ./scripts/gls.tcl
+SIM     ?= ./do_files/run_wrapper.tcl
 PNR     ?= ./scripts/pnr.tcl
 PNR_DIR ?= ./scripts/pnr
 PT      ?= ./scripts/pt_pnr.tcl
 
 ICC_GUI := $(if $(filter 1,$(GUI)),-gui,)
 
-.PHONY: all syn fm gls pnr pnr_init pnr_fp pnr_place pnr_cts pnr_route pnr_finish pt clean clean_pnr
+.PHONY: all syn fm gls pnr pnr_init pnr_fp pnr_place pnr_cts pnr_route pnr_finish pt clean clean_pnr sim
 
 all: syn
 
@@ -24,6 +25,9 @@ fm:
 
 gls:
 	vsim -do $(GLS)
+
+sim:
+	vsim -do $(SIM)
 
 pnr:
 	@mkdir -p ./logs
